@@ -1,0 +1,1 @@
+A Java-based Hospital Management System designed to manage patient records, doctor details, appointments, and billing efficiently. The system uses Java Swing for the user interface and MySQL with JDBC for secure database connectivity. It helps reduce manual work, improves data accuracy, and enables easy retrieval and management of hospital information.
